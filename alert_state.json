@@ -242,7 +242,7 @@
   "uniswap:daily_rise": "2026-09-18T14:59:15.649195",
   "pearl-2:daily_rise": "2026-11-19T13:09:51.713468",
   "injective-protocol:daily_rise": "2026-10-16T14:13:52.569643",
-  "starknet:daily_rise": "2026-12-05T21:34:42.792898",
+  "starknet:daily_rise": "2026-12-06T02:44:31.889322",
   "arweave:daily_rise": "2026-09-20T01:36:58.163656",
   "railgun:daily_rise": "2026-10-11T22:53:51.804974",
   "tezos:daily_rise": "2026-09-19T21:37:26.333358",
@@ -365,5 +365,5 @@
   "nexo:daily_drop": "2026-12-05T13:40:55.045536",
   "gnosis:daily_drop": "2026-12-05T13:41:05.747176",
   "jasmycoin:daily_drop": "2026-12-05T13:41:10.953297",
-  "algorand:daily_rise": "2026-12-05T21:34:40.363184"
+  "algorand:daily_rise": "2026-12-06T02:44:31.446599"
 }
