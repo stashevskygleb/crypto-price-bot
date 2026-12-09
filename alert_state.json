@@ -283,7 +283,7 @@
   "bending-spoons-xstock:daily_rise": "2026-10-11T14:28:26.808249",
   "sonic-3:daily_rise": "2026-10-12T02:09:52.074384",
   "wormhole:daily_rise": "2026-10-12T09:14:19.031567",
-  "starknet:daily_drop": "2026-12-07T01:17:12.397054",
+  "starknet:daily_drop": "2026-12-09T05:21:51.631809",
   "ethena:daily_drop": "2026-12-04T23:12:49.901554",
   "sonic-3:daily_drop": "2026-10-14T15:15:18.380953",
   "anvil:daily_rise": "2026-10-18T11:35:31.014863",
@@ -367,5 +367,6 @@
   "jasmycoin:daily_drop": "2026-12-05T13:41:10.953297",
   "algorand:daily_rise": "2026-12-06T02:44:31.446599",
   "kaspa:daily_rise": "2026-12-06T19:10:37.510114",
-  "zetachain:daily_rise": "2026-12-08T08:39:59.137408"
+  "zetachain:daily_rise": "2026-12-08T08:39:59.137408",
+  "algorand:daily_drop": "2026-12-09T05:21:51.322768"
 }
