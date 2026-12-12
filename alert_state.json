@@ -103,7 +103,7 @@
   "kinesis-silver:daily_rise": "2026-12-08T08:39:58.817505",
   "tagger:daily_rise": "2026-07-27T18:14:19.813981",
   "audiera:daily_drop": "2026-08-16T07:57:48.012917",
-  "unibase:daily_drop": "2026-09-21T13:19:51.603083",
+  "unibase:daily_drop": "2026-12-12T08:57:52.897248",
   "automatic-treasury-machine:daily_rise": "2026-07-28T08:00:48.958647",
   "bitway:daily_drop": "2026-12-07T23:44:09.123932",
   "collector-crypt:daily_rise": "2026-11-05T06:25:11.807464",
@@ -293,7 +293,7 @@
   "verse-world:daily_rise": "2026-10-22T00:58:18.257775",
   "irys:daily_rise": "2026-10-24T06:59:39.529569",
   "ethena:hourly_impulse": "2026-10-29T23:15:14.454413",
-  "cap-4:daily_rise": "2026-12-11T17:48:24.773221",
+  "cap-4:daily_rise": "2026-12-12T08:57:51.754332",
   "beam-2:daily_rise": "2026-10-31T05:31:10.082052",
   "kinetiq:daily_rise": "2026-11-06T21:36:21.574521",
   "pyth-network:daily_drop": "2026-12-05T13:40:58.736868",
@@ -369,5 +369,5 @@
   "kaspa:daily_rise": "2026-12-06T19:10:37.510114",
   "zetachain:daily_rise": "2026-12-08T08:39:59.137408",
   "algorand:daily_drop": "2026-12-09T05:21:51.322768",
-  "kite-2:daily_drop": "2026-12-11T17:48:24.445256"
+  "kite-2:daily_drop": "2026-12-12T08:57:52.270055"
 }
