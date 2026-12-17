@@ -131,7 +131,7 @@
   "akedo:daily_drop": "2026-11-21T00:20:28.173523",
   "venice-token:daily_rise": "2026-11-21T21:07:49.948262",
   "bitway:hourly_impulse": "2026-12-13T01:03:59.340001",
-  "ethereum:daily_rise": "2026-08-20T19:05:48.609438",
+  "ethereum:daily_rise": "2026-12-17T18:41:32.911803",
   "hyperliquid:daily_rise": "2026-08-20T15:19:48.873166",
   "official-trump:daily_rise": "2026-08-28T05:17:42.804188",
   "lighter:daily_rise": "2026-10-21T19:37:08.547083",
@@ -141,7 +141,7 @@
   "monad:daily_rise": "2026-08-20T16:37:58.000064",
   "ripple:daily_rise": "2026-08-22T08:11:38.394233",
   "telcoin:daily_rise": "2026-08-21T08:20:59.927723",
-  "ethena:daily_rise": "2026-12-08T20:53:45.263008",
+  "ethena:daily_rise": "2026-12-17T18:41:33.478508",
   "curve-dao-token:daily_rise": "2026-08-22T03:24:07.039847",
   "bitcoin-cash:daily_rise": "2026-09-23T10:05:59.979883",
   "bianrensheng:daily_rise": "2026-09-05T16:12:43.845148",
@@ -371,6 +371,6 @@
   "algorand:daily_drop": "2026-12-09T05:21:51.322768",
   "kite-2:daily_drop": "2026-12-12T08:57:52.270055",
   "pi-network:daily_rise": "2026-12-14T05:14:48.101599",
-  "cap-4:daily_drop": "2026-12-17T13:45:12.291611",
-  "o1-exchange:daily_drop": "2026-12-17T13:45:13.816549"
+  "cap-4:daily_drop": "2026-12-17T18:41:34.000222",
+  "o1-exchange:daily_drop": "2026-12-17T18:41:34.547407"
 }
