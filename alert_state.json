@@ -105,7 +105,7 @@
   "audiera:daily_drop": "2026-08-16T07:57:48.012917",
   "unibase:daily_drop": "2026-12-13T01:03:59.694539",
   "automatic-treasury-machine:daily_rise": "2026-07-28T08:00:48.958647",
-  "bitway:daily_drop": "2026-12-20T08:37:45.228246",
+  "bitway:daily_drop": "2026-12-20T14:50:53.674260",
   "collector-crypt:daily_rise": "2026-11-05T06:25:11.807464",
   "kaito:daily_drop": "2026-08-08T15:15:11.544637",
   "sandisk-bstocks-tokenized-stock:daily_rise": "2026-07-30T23:46:18.353104",
@@ -216,7 +216,7 @@
   "falcon-finance-ff:daily_rise": "2026-12-16T18:27:06.750090",
   "elrond-erd-2:daily_rise": "2026-09-03T09:43:52.041137",
   "edgex:daily_rise": "2026-09-04T09:29:13.861746",
-  "useless-3:daily_rise": "2026-09-23T05:16:13.201914",
+  "useless-3:daily_rise": "2026-12-20T14:50:54.333589",
   "artificial-inu-3:daily_drop": "2026-09-27T15:09:45.890375",
   "marscoin-4:daily_rise": "2026-09-06T04:26:04.836053",
   "non-playable-coin:daily_rise": "2026-09-04T13:43:06.176534",
@@ -373,5 +373,6 @@
   "pi-network:daily_rise": "2026-12-14T05:14:48.101599",
   "cap-4:daily_drop": "2026-12-18T07:20:47.363467",
   "o1-exchange:daily_drop": "2026-12-18T22:43:34.236276",
-  "impossible-cloud-network-token:daily_rise": "2026-12-18T19:01:07.800535"
+  "impossible-cloud-network-token:daily_rise": "2026-12-18T19:01:07.800535",
+  "energy-substantiation-wti-crude-oil:daily_rise": "2026-12-20T14:50:53.986276"
 }
