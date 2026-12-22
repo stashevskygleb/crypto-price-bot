@@ -105,7 +105,7 @@
   "audiera:daily_drop": "2026-08-16T07:57:48.012917",
   "unibase:daily_drop": "2026-12-13T01:03:59.694539",
   "automatic-treasury-machine:daily_rise": "2026-07-28T08:00:48.958647",
-  "bitway:daily_drop": "2026-12-22T19:07:38.861405",
+  "bitway:daily_drop": "2026-12-22T23:48:42.052957",
   "collector-crypt:daily_rise": "2026-11-05T06:25:11.807464",
   "kaito:daily_drop": "2026-08-08T15:15:11.544637",
   "sandisk-bstocks-tokenized-stock:daily_rise": "2026-07-30T23:46:18.353104",
@@ -153,7 +153,7 @@
   "dogwifcoin:daily_rise": "2026-09-22T06:10:17.276520",
   "zebec-network:daily_rise": "2026-12-16T07:46:31.632913",
   "fartcoin:daily_rise": "2026-08-22T04:47:25.017392",
-  "zcash:daily_rise": "2026-12-04T07:16:32.700436",
+  "zcash:daily_rise": "2026-12-22T23:48:41.578719",
   "whitebit:daily_rise": "2026-08-21T22:27:54.886962",
   "aave:daily_rise": "2026-08-22T08:51:31.989427",
   "pudgy-penguins:daily_rise": "2026-09-23T10:06:00.324775",
@@ -374,5 +374,6 @@
   "cap-4:daily_drop": "2026-12-18T07:20:47.363467",
   "o1-exchange:daily_drop": "2026-12-18T22:43:34.236276",
   "impossible-cloud-network-token:daily_rise": "2026-12-18T19:01:07.800535",
-  "energy-substantiation-wti-crude-oil:daily_rise": "2026-12-21T07:47:23.355749"
+  "energy-substantiation-wti-crude-oil:daily_rise": "2026-12-21T07:47:23.355749",
+  "skyai:daily_rise": "2026-12-22T23:48:42.567920"
 }
