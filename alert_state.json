@@ -105,7 +105,7 @@
   "audiera:daily_drop": "2026-08-16T07:57:48.012917",
   "unibase:daily_drop": "2026-12-13T01:03:59.694539",
   "automatic-treasury-machine:daily_rise": "2026-07-28T08:00:48.958647",
-  "bitway:daily_drop": "2026-12-30T02:50:43.332676",
+  "bitway:daily_drop": "2026-12-30T10:25:23.787084",
   "collector-crypt:daily_rise": "2026-12-27T15:43:54.409551",
   "kaito:daily_drop": "2026-08-08T15:15:11.544637",
   "sandisk-bstocks-tokenized-stock:daily_rise": "2026-07-30T23:46:18.353104",
@@ -242,7 +242,7 @@
   "uniswap:daily_rise": "2026-09-18T14:59:15.649195",
   "pearl-2:daily_rise": "2026-11-19T13:09:51.713468",
   "injective-protocol:daily_rise": "2026-10-16T14:13:52.569643",
-  "starknet:daily_rise": "2026-12-24T17:14:05.413059",
+  "starknet:daily_rise": "2026-12-30T10:25:23.167737",
   "arweave:daily_rise": "2026-09-20T01:36:58.163656",
   "railgun:daily_rise": "2026-10-11T22:53:51.804974",
   "tezos:daily_rise": "2026-09-19T21:37:26.333358",
@@ -376,6 +376,6 @@
   "impossible-cloud-network-token:daily_rise": "2026-12-18T19:01:07.800535",
   "energy-substantiation-wti-crude-oil:daily_rise": "2026-12-21T07:47:23.355749",
   "skyai:daily_rise": "2026-12-23T03:41:43.021777",
-  "magma-finance:daily_rise": "2026-12-30T02:50:40.717446",
+  "magma-finance:daily_rise": "2026-12-30T10:25:22.691236",
   "btse-token:daily_drop": "2026-12-29T16:24:40.974974"
 }
