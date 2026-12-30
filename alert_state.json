@@ -58,7 +58,7 @@
   "uniswap:hourly_impulse": "2026-12-05T13:40:40.924766",
   "dexe:daily_drop": "2026-07-30T23:46:17.912894",
   "dexe:hourly_impulse": "2026-07-17T16:38:30.226127",
-  "bittensor:daily_drop": "2026-12-05T13:40:42.354419",
+  "bittensor:daily_drop": "2026-12-30T17:53:56.817509",
   "bittensor:hourly_impulse": "2026-12-04T23:12:48.166872",
   "world-liberty-financial:daily_drop": "2026-12-05T21:34:43.733488",
   "world-liberty-financial:hourly_impulse": "2026-08-22T06:14:59.844736",
@@ -376,6 +376,6 @@
   "impossible-cloud-network-token:daily_rise": "2026-12-18T19:01:07.800535",
   "energy-substantiation-wti-crude-oil:daily_rise": "2026-12-21T07:47:23.355749",
   "skyai:daily_rise": "2026-12-23T03:41:43.021777",
-  "magma-finance:daily_rise": "2026-12-30T10:25:22.691236",
+  "magma-finance:daily_rise": "2026-12-30T17:53:57.173068",
   "btse-token:daily_drop": "2026-12-29T16:24:40.974974"
 }
